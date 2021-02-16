@@ -31,7 +31,6 @@ Chosen Feature - **matching on preference**
 - a button to adjust personal preference 
 
 
-![wireframe-scketch](./images/sketch-wireframe-1.jpg)
 
 
 

@@ -31,10 +31,7 @@ Chosen Feature - **matching on preference**
 - a button to adjust personal preference 
 
 
-![](https://github.com/sarahverkade/matching-application.git/raw/main/images/sketch-wireframe-1.jpg)
-
-
-![wireframe-scketch](images/sketch-wireframe-1.jpg)
+![wireframe-scketch](./images/sketch-wireframe-1.jpg)
 
 
 

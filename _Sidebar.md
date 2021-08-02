@@ -3,7 +3,7 @@
 ---
 ### Concept 
 - [Job stories](Concept-&-Job-stories)
-- [Requirements](Requirements)
+- [Requirements list](Requirements)
 - [Wireframe](Wireframe)
 - [Style guide](Style-guide)
 ---

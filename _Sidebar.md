@@ -9,6 +9,7 @@
 ---
 ### Configuratie
 - [Command line](Command-line)
+- [Text editor](Text-editor)
 - [Linters](Linters)
 - [Deployment](Deployment)
 ---

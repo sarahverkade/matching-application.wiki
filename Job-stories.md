@@ -1,5 +1,11 @@
-# Week 1	
-## Project Tech - Job stories
+## Project Tech - Week 1
+
+### Gekozen Feature  
+**Profiel aanmaken en bewerken**
+
+***
+
+### Concept ideeën
 
 **Feature 1: Filteren op voorkeuren**<br>
 Wanneer ik als gebruiker van een dating app op zoek ben naar een serieuze partner voor een lange relatie, wil ik mijn voorkeur kunnen filteren op personen die al eens een serieuze relatie hebben gehad van minimaal 1 jaar omdat ik geloof dat ervaring met relaties belangrijk is.
@@ -16,5 +22,5 @@ Wanneer ik voor het eerst de dating app gebruik als nieuwe gebruiker, dan wil ee
 **Feature 5: The riddle**<br>
 Wanneer ik met iemand chat via de dating app dan wil ik dat onze profiel foto's zichtbaar wordt bij elke keer dat we een overeenkomst vinden in onze interesses. Bij tien overeenkomsten is de profiel foto volledig zichtbaar. Op deze manier hoop ik een partner te vinden die echt bij me past en het uiterlijk in eerste instantie niet belangrijk is.
 
-### Gekozen - Feature 4: Profiel aanmaken en bewerken
+
 

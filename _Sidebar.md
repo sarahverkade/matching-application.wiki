@@ -1,11 +1,20 @@
 ### Home
 - [Home](home)
 ---
-### Project 
-- 
+### Concept 
+- [Job stories](Concept-&-Job-stories)
+- [Requirements](Requirements)
+- [Wireframe](Wireframe)
+- [Style guide](Style-guide)
 ---
-### Backend
-- 
-- 
+### Configuratie
+- [Command line](Command-line)
+- [Linters](Linters)
+- [Deployment](Deployment)
+---
+### Server-side
+- [Templating engine](Templating-engine)
+- [Database structure](Database-structure)
+- [Deployment](Deployment)
 ---
 

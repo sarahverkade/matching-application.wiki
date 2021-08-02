@@ -1,34 +1,57 @@
 # Week 1	
 ## Project Tech - Job stories
 
-**Concept** *Dating app for singles* 
-Users: Singles between the age of 30 & 40
-Target audience: People who want to find a partner that matches their own personal preferences to increase the chance of finding a partner for life.
+**Feature 1: Filteren op voorkeuren**<br>
+Wanneer ik als gebruiker van een dating app op zoek ben naar een serieuze partner voor een lange relatie, wil ik mijn voorkeur kunnen filteren op personen die al eens een serieuze relatie hebben gehad van minimaal 1 jaar omdat ik geloof dat ervaring met relaties belangrijk is.
+
+**Feature 2: Een review plaatsen**<br>
+Wanneer ik een niet geslaagde date met iemand heb gehad, waar ik een match mee had via de dating app, dan wil ik achteraf de persoon kunnen un-matchen en een review achterlaten in de app. 
+
+**Feature 3: Gebruikers blokkeren en deblokkeren**<br>
+Wanneer ik op de chat pagina zit in mijn dating app account, dan wil ik de optie hebben om andere gebruikers waar ik mee chat of heb gechat, te blokkeren en te deblokkeren.
+
+**Feature 4: Profiel aanmaken en bewerken**<br>
+Wanneer ik voor het eerst de dating app gebruik als nieuwe gebruiker, dan wil een profiel kunnen aanmaken met mijn persoonlijke gegevens en op een later moment ook kunnen bewerken indien nodig. 
+
+**Feature 5: The riddle**<br>
+Wanneer ik met iemand chat via de dating app dan wil ik dat onze profiel foto's zichtbaar wordt bij elke keer dat we een overeenkomst vinden in onze interesses. Bij tien overeenkomsten is de profiel foto volledig zichtbaar. Op deze manier hoop ik een partner te vinden die echt bij me past en het uiterlijk in eerste instantie niet belangrijk is.
+
+### Gekozen - Feature 4: Profiel aanmaken en bewerken
+
+***
+
+## Requirements list
+
+**1. Registratie/bewerken pagina:**
+* naam
+* leeftijd
+* geslacht 
+* gebruikersnaam
+* wachtwoord 
+* button 'Opslaan'
+
+**2.Inlog pagina:**
+* veld voor gebruikersnaam
+* veld voor wachtwoord
+* link 'Wachtwoord vergeten'
+* button 'Inloggen'
+* link 'Registreren'
+
+**3. Profiel pagina:**
+* profiel foto
+* naam
+* leeftijd
+* geslacht
+* button 'bewerken profiel'
 
 
-**Feature one** *Filtering on preference* 
-When I am exploring other users to find a match I want to be able to filter on users that have not been in a relationship for at least one year because I feel it is important to process emotions of any previous relationship in order to increase my  chances of finding a partner for the long run.
+***
 
-**Feature two** *Placing an review*
-If I made a match with someone but it turned out not te be the right partner for me, I want  the option to unmatch this person and wright a review so that future matches can read wat to expect and don’t have to waste time.
-
-**Feature three** *Filtering on profile*
-When I open my chat page I want to be able to filter my chat history on users that best matches my personal preferences so that it will be easier to pick a date.
-
-**Feature four** *Matching on preference* 
-When I’m ready to fill out my preferences, I want the option to select “want kids” and “don’t want kids” and “not relevant” as an criteria so that the matching app will only match users with the same preference. In that way I don’t have to waste any time figuring out the deal  breakers later on when I already started chatting with someone. 
-
-**Feature five** *Diving into detail* 
-When I start chatting with someone for the first time, I want our profile picture to slowly become visible by every time we find a similar connection in our conversation. By doing this I hope to establish a deeper sense of someones personality before I judge their appearance. 
+## Wireframe 
 
 
-Chosen Feature - **matching on preference** 
 
-**Requirements list**
-- a profile page for personal preferences 
-- a menu to select preferences
-- a button to confirm personal preference 
-- a button to adjust personal preference 
+
 
 
 <img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/sketch-wireframe-1.jpg" width="400px">

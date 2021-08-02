@@ -2,7 +2,7 @@
 - [Home](home)
 ---
 ### Concept 
-- [Job stories](Concept-&-Job-stories)
+- [Job stories](Job-stories)
 - [Requirements list](Requirements)
 - [Wireframe](Wireframe)
 - [Style guide](Style-guide)

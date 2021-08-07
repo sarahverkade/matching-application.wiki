@@ -13,7 +13,7 @@ I completed the 'Hello World' exercise to get familiair with the Github flow. Al
 - Completed the CLI tutorial (_tutorial code: c2FyYWggdmVya2FkZQo=_).
 - Played around with my bash_profile.
 - Did some research on common features for dating apps.
-- Wrote 5 job story ideas and picked one for my feature.
+- Wrote [5 job story ideas](https://github.com/sarahverkade/matching-application/wiki/Concept-&-Job-stories) and picked one for my feature.
 - Made a requirements list. 
 - Drew a wireframe.
 

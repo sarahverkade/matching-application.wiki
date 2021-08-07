@@ -9,11 +9,17 @@ I completed the 'Hello World' exercise to get familiair with the Github flow. Al
 - Completed the 'Hello World' exercise.
 - Created a repository for my project and added a readme.
 - Started with my Wiki documentation and added a sidebar & footer.
-- Added a open source MIT license 
+- Added a open source MIT license. 
+- Completed the CLI tutorial (_tutorial code: c2FyYWggdmVya2FkZQo=_).
+- Played around with my bash_profile.
+- Did some research on common features for dating apps.
+- Wrote 5 job story ideas and picked one for my feature.
+- Made a requirements list. 
+- Drew a wireframe.
 
 ### The struggles & the joys
 
-All the exercises where pretty straightforward. It was fun and easy to follow and I liked playing around with the terminal. Even though I did not struggle with anything yet, it was a lot of new information. Things like the basic git and terminal commands takes some time and practice to master so til then, I made a cheatsheet I can refer to whenever I get lost. 
+All the exercises where pretty straightforward. It was fun and easy to follow and I liked playing around with the terminal. Even though I did not struggle with anything yet, it was a lot of new information. Things like the basic git and terminal commands takes some time and practice to master. In the meantime I will be using the [Designers guide to the terminal](https://react.design/terminal) and [The 20 git commands](https://dzone.com/articles/top-20-git-commands-with-examples) as a cheatsheet. 
 
 
 ## Backend

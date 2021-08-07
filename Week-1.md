@@ -19,7 +19,7 @@ I completed the 'Hello World' exercise to get familiair with the Github flow. Al
 
 ### The struggles & the joys
 
-All the exercises where pretty straightforward. It was fun and easy to follow and I liked playing around with the terminal. Even though I did not struggle with anything yet, it was a lot of new information. Things like the basic git and terminal commands takes some time and practice to master. In the meantime I will be using the [Designers guide to the terminal](https://react.design/terminal) and [The 20 git commands](https://dzone.com/articles/top-20-git-commands-with-examples) as a cheatsheet. 
+All the exercises where pretty straightforward. It was fun and easy to follow and I liked playing around with the terminal. Even though I did not struggle with anything yet, it was a lot of new information. Things like the basic git and terminal commands will take some time and practice to master. In the meantime I will be using the [Designers guide to the terminal](https://react.design/terminal) and [The 20 git commands](https://dzone.com/articles/top-20-git-commands-with-examples) as a cheatsheet. 
 
 
 ## Backend

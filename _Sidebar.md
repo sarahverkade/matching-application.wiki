@@ -1,5 +1,5 @@
 ### Home
-- [Welcome](Welcome)
+- [Home](Home)
 ---
 ### Concept 
 - [Concept & Job stories](Concept-&-Job-stories)

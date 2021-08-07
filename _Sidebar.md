@@ -8,7 +8,7 @@
 - [Style guide](Style-guide)
 ---
 ### Configuratie
-- [Version control line](Version-control)
+- [Version control](Version-control)
 - [Command line](Command-line)
 - [Text editor](Text-editor)
 - [Linters](Linters)

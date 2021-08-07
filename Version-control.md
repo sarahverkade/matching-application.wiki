@@ -1,6 +1,6 @@
 ### What tha Git?
 
-This week I learned about Git. If I understand correctly, Git takes snapshots of changes I made in files and saves it as a version of that file when I stage or commit that change. Also known as version control (VSC). This means that if I made a change but I would like to undo that change and go back to the previous state of my file, I can do so without writing my code over and over again. Great! Git has 3 main states:<br><br>
+Git takes snapshots of changes I made in files and saves it as a version of that file when I stage or commit that change. Also known as version control (VSC). This means that if I made a change but I would like to undo that change and go back to the previous state of my file, I can do so without writing my code over and over again. Great! Git has 3 main states:<br><br>
 **1. Modified**<br>
 This state means that changes to a file has been made but not yet been officially added to the main file version (not yet been committed).<br><br>
 **2. Staged**<br>

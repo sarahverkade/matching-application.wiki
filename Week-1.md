@@ -15,7 +15,7 @@ I completed the 'Hello World' exercise to get familiair with the Github flow. Al
 - Did some research on common features for dating apps.
 - Wrote [5 job story ideas](https://github.com/sarahverkade/matching-application/wiki/Concept-&-Job-stories) and picked one for my feature.
 - Made a [requirements list](https://github.com/sarahverkade/matching-application/wiki/Requirements-list). 
-- Drew a wireframe.
+- Drew a [wireframe](https://github.com/sarahverkade/matching-application/wiki/Wireframe).
 
 ### The struggles & the joys
 

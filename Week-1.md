@@ -26,9 +26,9 @@ All the exercises where pretty straightforward. It was fun and easy to follow an
 
 ### What I learned 
 
-This week I learned a lot about Node.js, What NPM packages are and how to install them using the terminal, and the differences between client vs. server-side. 
-Node.js is a runtime-javascript environment which means that it executes JavaScript code outside of the webbrowser and can therefore be used for frontend and backend programming. 
-NPM is the package manager for Node.js 
+This week I learned a lot about Node.js, what NPM packages are and how to install them using the terminal. I also learned about the differences between client vs. server-side. 
+In a nutshell I learned that Node.js is a runtime-javascript environment which means that it executes JavaScript code outside of the webbrowser and can therefore be used for frontend and backend programming. That NPM is a package manager for Node.js which allows me to install open source modules and use it in my code. 
+
 
 ### What I did
 

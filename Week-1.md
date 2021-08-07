@@ -23,3 +23,19 @@ All the exercises where pretty straightforward. It was fun and easy to follow an
 
 
 ## Backend
+
+### What I learned 
+
+This week I learned a lot about Node.js, What NPM packages are and how to install them using the terminal, and the differences between client vs. server-side. 
+Node.js is a runtime-javascript environment which means that it executes JavaScript code outside of the webbrowser and can therefore be used for frontend and backend programming. 
+NPM is the package manager for Node.js 
+
+### What I did
+
+- Read the Node.js documentation (link) 
+- Downloaded the latest Node.js version for Mac.
+- Visited the NPM website and looked for packages to install and play around with.
+- Completed the 'Managing packages with NPM' course by freeCodeCamp. 
+- Installed Node.js (code block)
+- Installed NPM (code block)
+- Installed dependecies 

@@ -37,6 +37,7 @@ This week I learned a lot about Node.js, what NPM packages are and how to instal
 - Made the boilerplate for my application and a package.json file. 
 - Visited the NPM website and searched for packages to install locally and play around with
 - Made run scripts for Express, camelCase and Nodemon. Installed Nodemon as a devDependency. 
+- Made a .gitignore file and copied [the standard gitignore code ](https://github.com/github/gitignore/blob/master/Node.gitignore) from github.
 
 
 

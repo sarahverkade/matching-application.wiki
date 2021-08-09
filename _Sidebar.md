@@ -16,6 +16,7 @@
 ### Configuratie
 - [Version control](Version-control)
 - [Command line](Command-line)
+- [Code standards](Code-standards)
 - [Text editor](Text-editor)
 - [Linters](Linters)
 - [Deployment](Deployment)

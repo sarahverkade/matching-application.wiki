@@ -24,6 +24,5 @@
 ### Server-side
 - [Templating engine](Templating-engine)
 - [Database structure](Database-structure)
-- [Deployment](Deployment)
 ---
 

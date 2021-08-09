@@ -26,16 +26,18 @@ All the exercises where pretty straightforward. It was fun and easy to follow an
 
 ### What I learned 
 
-This week I learned a lot about Node.js, what NPM packages are and how to install them using the terminal. I also learned about the differences between client vs. server-side. 
-In a nutshell I learned that Node.js is a runtime-javascript environment which means that it executes JavaScript code outside of the webbrowser and can therefore be used for frontend and backend programming. That NPM is a package manager for Node.js which allows me to install open source modules and use it in my code. 
+This week I learned a lot about Node.js, what NPM packages are and how to install them using the terminal. In a nutshell I learned that Node.js is a runtime-javascript environment which means that it executes JavaScript code outside of the webbrowser and therefore can be used for frontend and backend programming. That NPM is a package manager for Node.js which allows me to install open source modules and use it in my code. I also learned about global and local packages. Installing packages globally will save them on my computer and allows me to acces them from any directory via my terminal. Locally installed packages are saved to my node_modules file in my current working directory and can be accessed using 'require' in my code. I also learned that saving packages as a dependency or devDependency differs from the way I want to use it. E.g. Nodemon is a package that automatically restarts my server whenever I make a change in my code and is therefore considered a developers tool, so a devDependency. I made a run script in my package.json file to start Nodemon in my terminal.
+
 
 
 ### What I did
 
-- Read the Node.js documentation (link) 
+- Read the [Node.js documentation](https://nodejs.dev/learn/introduction-to-nodejs)
 - Downloaded the latest Node.js version for Mac.
-- Visited the NPM website and looked for packages to install and play around with.
-- Completed the 'Managing packages with NPM' course by freeCodeCamp. 
-- Installed Node.js (code block)
-- Installed NPM (code block)
-- Installed dependecies 
+- Made the boilerplate for my application and a package.json file. 
+- Visited the NPM website and searched for packages to install locally and play around with
+- Made run scripts for Express, camelCase and Nodemon. Installed Nodemon as a devependency. 
+
+
+
+

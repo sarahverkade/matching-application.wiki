@@ -5,7 +5,6 @@
 - [Concept & Job stories](Concept-&-Job-stories)
 - [Requirements list](Requirements-list)
 - [Wireframe](Wireframe)
-- [Style guide](Style-guide)
 ---
 ### Weekly recap
 - [Week 1](Week-1)

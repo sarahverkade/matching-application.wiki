@@ -26,3 +26,7 @@ EJS is nothing more than embedded javascript for html. EJS uses some simple scri
 <%- include('partials/footer.ejs') %>
 ```
 
+### Sources
+
+https://ejs.co/
+

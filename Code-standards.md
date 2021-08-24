@@ -6,6 +6,6 @@ I never really understood the concept of clean code until I had to review someon
 
 ### Variables 
 
-### Formatting
+### Avoid mental mapping
 
 ### Error handlers 

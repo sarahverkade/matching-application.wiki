@@ -12,7 +12,7 @@ using MongoDB's native drivers
 - Connect using MongoDB Compass
 visualise your data with MongoDB's GUI
 
-### What is chose 
+### What I chose 
 
 The last one is the most user friendly but I decided to go with the second: Using the native driver. I found this to be just as easy to control since MongoDB provides a connection string that I can copy and implement in my code. All I had to do was change my username, password in the string and it was ready to use.
 

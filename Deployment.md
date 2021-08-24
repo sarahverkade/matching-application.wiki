@@ -28,3 +28,9 @@ After comparing Digital Ocean with Heroku, I decided to use Heroku because it is
 To deploy my app with Heroku I had to make an Heroku account and install a Heroku git repository. Using the command ``` heroku login ``` I could login to my repository and push my code to the heroku platform. I also had to make a Procfile to store the run script for Heroku. I used ``` touch Procfile ``` and added ``` web: nodemon index.js ```
 
 My app is now deployed. Visit https://sarah-blok-tech.herokuapp.com/ to view the app. 
+
+
+## Sources
+
+https://www.heroku.com/
+https://www.digitalocean.com/

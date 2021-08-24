@@ -1,6 +1,6 @@
 ## Cheatsheet
 
-The Command-line-interface is a way to navigate trough your files like you would normally do but than using your terminal. You can enter commands to create, find, update or delete files and it is a great tool to use when working with Git and Github. 
+The Command-line-interface is a way to navigate trough your files like you would normally do using a Graphic-user-interface (GUI) but with CLI your are using the terminal. You can enter commands to create, find, update or delete files and it is a great tool to use when working with Git and Github. 
 
 ## Basic commands
 Some basic commands I will be using a lot trough out this project: 

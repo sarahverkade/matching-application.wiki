@@ -9,11 +9,34 @@ Here is an example of my css code after.<br>
 <img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/cleanCode.png" width="300px">
 <br>
 
-I also had some code commented out in my index.js from when I was trying out some functions. I also deleted that code. Here is an example of the code in my index.js file before. 
+I also had some code commented out in my index.js from when I was trying out some functions. I deleted that code. Here is an example of the code in my index.js file before. 
+```
+// ========================
+// User Login (kan niet zonder sessions & authentication godverdomme)
+// ========================
 
+/* 
+app.post("/login", async (req, res) =>{
+  const signIn = {
+    email: req.body.email,
+    password: req.body.password,
+  };
+  const registered = db.collection("users").findOne({_id: "10"});
+  if (signIn) {
+    await registered;
+  }  
+  if (signIn == registered ) {
+    res.redirect("/profile");
+    console.log("user exists");
+  } else {
+    res.redirect("/register");
+    console.log("does not exists");
+  }
+});
+*/
+```
 
-Pardon my french. After a lot of trial and error 
-
+Pardon my french. After a lot of trial and error I came to the conclusion that this function won't work so I deleted it.
 
 
 ### Comments

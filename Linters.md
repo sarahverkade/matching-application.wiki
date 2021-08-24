@@ -14,6 +14,6 @@ to run ESlint and check for inconsistency in my code I added a run script to my 
 
 ### Sources
 
-https://github.com/wesbos/eslint-config-wesbos
-https://eslint.org/
+https://github.com/wesbos/eslint-config-wesbos<br>
+https://eslint.org/<br>
 https://www.npmjs.com/package/eslint

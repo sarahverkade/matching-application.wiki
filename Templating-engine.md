@@ -9,5 +9,20 @@ I did some research on pug and ejs because these are the templates also referred
 ### What EJS and why I chose it
 EJS is nothing more than embedded javascript for html. EJS uses some simple script tags that makes it possible to include javascript in my html files. I used the [official documentation](https://ejs.co/) of ejs as a guideline. Since JavaScript is not new to me it seemed easier to use than pug. I installed ejs using npm install via Cli. In my directory i made a folder 'views' where i put all the html templates. I made a html template for my footer and head to include in other html pages.
 
+- Partial for head
 
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/partialsHead.png" width="300">
+
+- Partial for footer
+
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/partialsFooter.png" width="300">
+
+- Includes
+
+```
+<%- include('partials/head.ejs') %>
+```
+```
+<%- include('partials/footer.ejs') %>
+```
 

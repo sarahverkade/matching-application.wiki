@@ -27,4 +27,7 @@ Below is an example of what my Database structure looks like.
 
 <img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/databaseStructure.png" width="400px">
 
+### Sources
 
+https://www.mongodb.com/
+https://docs.mongodb.com/manual/

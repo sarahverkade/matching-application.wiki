@@ -18,12 +18,18 @@ I chose beautify to make my code a bit prettier. I used in beautify before in ot
 ### Another extension 
 The below extension I installed but haven't tried out yet. I thought it might come in handy when working on the team assignment but that didn't happen. It offers a simple way of collaborating with others on the same code and you can work together on debugging, deploying and much more. 
 
+- Branch in window title
+This extension shows in which branch you are currently working. This way I don't have to use ```git branch``` all the time. Below is how this is set in my settings.json file.
+
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/settingsJson.png" width="400">
+
 - Live Share
 
 ## Themes
 
 I chose to install the Cabalt2 Theme Official. I thought the colours where pretty awesome but after a while I noticed that my eyes started to hurt a little so I got back to using the VSC default Dark+ theme . I tried out some other default themes aswel but I like the Dark+ so I'm sticking with that one. 
 
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/extensions.png" width="300">
 
 
 

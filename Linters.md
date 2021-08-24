@@ -12,5 +12,8 @@ to run ESlint and check for inconsistency in my code I added a run script to my 
 
 <img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/eslint.png" width="300">
 
+### Sources
 
-
+https://github.com/wesbos/eslint-config-wesbos
+https://eslint.org/
+https://www.npmjs.com/package/eslint

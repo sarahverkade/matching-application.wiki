@@ -40,9 +40,22 @@ Pardon my french. After a lot of trial and error I came to the conclusion that t
 
 
 ### Comments
+Comments make it easier to understand what code does. For others who review my code but also for myself. I used comments for pieces of code that I thought need some explanation. Below is an example of a comment to explain what my middleware does.
 
-### Variables 
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/comments.png" width="300px">
 
 ### Avoid mental mapping
+I used const to declare variables because the values in my functions don't need to change. To make my code cleaner I tried to give my variables semantic meaning. Below is an example of a const in my code: 
+
+<img src="https://github.com/sarahverkade/matching-application/blob/main/public/images/vars.png" width="300px">
+
 
 ### Error handlers 
+If an error accures I want to see it so I can do something about it. I used an error handler in my main function when connecting to the database:
+
+```
+ } catch (e) {
+      console.error(e);
+  } 
+```
+
